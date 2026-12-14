@@ -1,0 +1,12 @@
+{
+  "name": "folio-bank-api-example",
+  "version": "1.0.0",
+  "description": "Folio (Norwegian bank) API: accounts, transactions, and payments prepared for signing in the app. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node cli.js help",
+    "test": "node --test test/validate.test.js"
+  }
+}

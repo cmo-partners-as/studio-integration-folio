@@ -1,0 +1,10 @@
+{
+  "slug": "folio",
+  "name": "Folio bank API",
+  "category": "accounting-bank",
+  "summary": "Read Folio accounts and transactions, and prepare payments that a person signs in the app. Money cannot move from code.",
+  "usedIn": [],
+  "language": "Node.js",
+  "needs": ["FOLIO_API_KEY"],
+  "deployable": false
+}
